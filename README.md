@@ -31,7 +31,7 @@ Currently serving as **Data & AI Engineer (Production)** at **Tech & Analytics C
 
 ### Flagship Project — [Clinical Trial Eligibility & Evidence Triage Agent (`clinical-trial-evidence-agent`)](https://github.com/GabrielSMurillo/clinical-trial-evidence-agent)
 - **What it does:** Production-oriented HealthTech multi-agent workbench built with **Google ADK 2.x**, **MCP Python SDK 2.x (`MCPServer`)**, **FastAPI**, **Next.js 15 / React 19**, and **Cloud Run** manifests over public/synthetic data (`ClinicalTrials.gov v2`, `PubMed E-utilities`, `Synthea` schema).
-- **Verified Production Controls:** **`13 / 13` CI Agent Evals (`100.0%`)** (eligibility, renal/pediatric exclusions, citation grounding, RBAC, PHI & prompt-injection blocks, FinOps budget caps) + **`18 / 18` pytest tests** passing in **GitHub Actions**.
+- **Verified Production Controls:** **`13 / 13` CI Agent Evals (`100.0%`)** (eligibility, renal/pediatric exclusions, citation grounding, RBAC, PHI & prompt-injection blocks, FinOps budget caps) + **`20 / 20` pytest tests** passing in **GitHub Actions**.
 - **Stack:** `Python 3.12` · `Google ADK` · `MCP` · `FastAPI` · `Next.js 15` · `Docker` · `Cloud Run` · `GitHub Actions`
 
 ---
