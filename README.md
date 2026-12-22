@@ -2,7 +2,7 @@
 
 **AI & Data Engineer** · Production Agentic Systems · Multi-Cloud (GCP, Azure, AWS) · HealthTech
 
-[Portfolio](https://portfolio-gabriel-murillo.vercel.app) · [LinkedIn](https://www.linkedin.com/in/gabriel-santiago-murillo01/) · [Email](mailto:santiagomurillob@gmail.com)
+[Portfolio](https://portfolio-gabriel-murillo.vercel.app) · [Flagship Live Demo](https://clinical-trial-evidence-agent.vercel.app) · [LinkedIn](https://www.linkedin.com/in/gabriel-santiago-murillo01/) · [Email](mailto:santiagomurillob@gmail.com)
 
 > Bogotá, Colombia (`UTC-5` · Direct US Time Zone Overlap) · English C1 · Open to US Remote Roles (`AI Engineer` · `Forward Deployed Engineer` · `Senior Data Engineer`) and **Agent Production Readiness** sprints.
 
@@ -37,9 +37,10 @@ My day-to-day engineering work lives in private repositories under a separate wo
 ## Featured Projects
 
 ### Flagship Project — [Clinical Trial Eligibility & Evidence Triage Agent (`clinical-trial-evidence-agent`)](https://github.com/GabrielSMurillo/clinical-trial-evidence-agent)
-- **What it does:** Production-oriented HealthTech multi-agent workbench built with **Google ADK 2.x**, **MCP Python SDK 2.x (`MCPServer`)**, **FastAPI**, **Next.js 15 / React 19**, and **Cloud Run** manifests over public/synthetic data (`ClinicalTrials.gov v2`, `PubMed E-utilities`, `Synthea` schema).
-- **Verified Production Controls:** **`13 / 13` CI Agent Evals (`100.0%`)** (eligibility, renal/pediatric exclusions, citation grounding, RBAC, PHI & prompt-injection blocks, FinOps budget caps) + **`20 / 20` pytest tests** passing in **GitHub Actions**.
-- **Stack:** `Python 3.12` · `Google ADK` · `MCP` · `FastAPI` · `Next.js 15` · `Docker` · `Cloud Run` · `GitHub Actions`
+- **Live Demo:** [clinical-trial-evidence-agent.vercel.app](https://clinical-trial-evidence-agent.vercel.app) (**Vercel** frontend + **GCP Cloud Run** FastAPI + Google ADK backend)
+- **What it does:** Production-oriented HealthTech multi-agent workbench built with **Google ADK 2.x**, **MCP Python SDK 2.x (`MCPServer`)**, **FastAPI**, **Next.js 15 / React 19**, deployed live on **Vercel + GCP Cloud Run** over public/synthetic data (`ClinicalTrials.gov v2`, `PubMed E-utilities`, `Synthea` schema).
+- **Verified Production Controls:** **`13 / 13` CI Agent Evals (`100.0%`)** (eligibility, renal/pediatric exclusions, citation grounding, RBAC, PHI & prompt-injection blocks, FinOps budget caps) + **`52 / 52` pytest tests** passing in **GitHub Actions**.
+- **Stack:** `Python 3.12` · `Google ADK` · `MCP` · `FastAPI` · `Next.js 15` · `Docker` · `Vercel` · `Cloud Run` · `GitHub Actions`
 
 ---
 
