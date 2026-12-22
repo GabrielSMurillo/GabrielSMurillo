@@ -39,7 +39,7 @@ My day-to-day engineering work lives in private repositories under a separate wo
 ### Flagship Project — [Clinical Trial Eligibility & Evidence Triage Agent (`clinical-trial-evidence-agent`)](https://github.com/GabrielSMurillo/clinical-trial-evidence-agent)
 - **Live Demo:** [clinical-trial-evidence-agent.vercel.app](https://clinical-trial-evidence-agent.vercel.app) (**Vercel** frontend + **GCP Cloud Run** FastAPI + Google ADK backend)
 - **What it does:** Production-oriented HealthTech multi-agent workbench built with **Google ADK 2.x**, **MCP Python SDK 2.x (`MCPServer`)**, **FastAPI**, **Next.js 15 / React 19**, deployed live on **Vercel + GCP Cloud Run** over public/synthetic data (`ClinicalTrials.gov v2`, `PubMed E-utilities`, `Synthea` schema).
-- **Verified Production Controls:** **`13 / 13` CI Agent Evals (`100.0%`)** (eligibility, renal/pediatric exclusions, citation grounding, RBAC, PHI & prompt-injection blocks, FinOps budget caps) + **`52 / 52` pytest tests** passing in **GitHub Actions**.
+- **Verified Production Controls:** **`13 / 13` CI Agent Evals (`100.0%`)** (eligibility, renal/pediatric exclusions, citation grounding, RBAC, PHI & prompt-injection blocks, FinOps budget caps) + **50+ pytest tests** passing in **GitHub Actions**.
 - **Stack:** `Python 3.12` · `Google ADK` · `MCP` · `FastAPI` · `Next.js 15` · `Docker` · `Vercel` · `Cloud Run` · `GitHub Actions`
 
 ---
