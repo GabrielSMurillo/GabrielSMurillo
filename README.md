@@ -16,6 +16,12 @@ Currently serving as **Data & AI Engineer (Production)** at **Tech & Analytics C
 
 ---
 
+## Professional Activity
+
+My day-to-day engineering work lives in private repositories under a separate work account, [@GabrielSMurillo001](https://github.com/GabrielSMurillo001): **4,100+ contributions** between December 2025 and December 2026, as counted by GitHub. The code is confidential; the projects below are public and can be reviewed in full.
+
+---
+
 ## Tech Stack
 
 | Domain | Technologies & Practices |
