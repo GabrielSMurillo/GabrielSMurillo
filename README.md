@@ -1,6 +1,6 @@
 # Gabriel Santiago Murillo Barragán
 
-**AI & Data Engineer** · Production Agentic Systems · GCP · HealthTech
+**AI & Data Engineer** · Production Agentic Systems · Multi-Cloud (GCP, Azure, AWS) · HealthTech
 
 [Portfolio](https://portfolio-gabriel-murillo.vercel.app) · [LinkedIn](https://www.linkedin.com/in/gabriel-santiago-murillo01/) · [Email](mailto:santiagomurillob@gmail.com)
 
@@ -27,7 +27,8 @@ My day-to-day engineering work lives in private repositories under a separate wo
 | Domain | Technologies & Practices |
 | --- | --- |
 | **AI & Agentic Systems** | `Google ADK` · `MCP` · `Gemini` · `Claude` · `Agent Evals (CI)` · `LLM FinOps (Routing & Cost Caps)` · `Permissions & Guardrails` |
-| **Data & Cloud (GCP)** | `BigQuery` · `Dataform` · `Cloud Run` · `PostgreSQL` · `Pub/Sub` · `Vertex AI` · `Looker` · `SQL` |
+| **Cloud** | **GCP (primary):** `Cloud Run` · `Pub/Sub` · `Vertex AI` · **Azure:** `Azure Functions` · **AWS:** `Lambda` · `S3` |
+| **Data** | `BigQuery` · `Dataform` · `PostgreSQL` · `Looker` · `SQL` |
 | **Software & APIs** | `Python` · `TypeScript` · `React` · `Next.js` · `FastAPI` · `Docker` · `GitHub Actions` |
 | **Applied ML & Domain** | `PyTorch` · `TensorFlow` · `Computer Vision` · `Audio Signal Processing` · `Explainable AI (Grad-CAM / Saliency)` · `ODE Modeling` |
 
