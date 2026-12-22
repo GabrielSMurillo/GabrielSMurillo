@@ -44,6 +44,11 @@ My day-to-day engineering work lives in private repositories under a separate wo
 
 ---
 
+### [Clinical FHIR Lakehouse & Hybrid Search (`clinical-fhir-lakehouse`)](https://github.com/GabrielSMurillo/clinical-fhir-lakehouse)
+- **What it does:** Models synthetic **FHIR R4** records (Synthea) with **dbt Core + DuckDB** through tested bronze, silver, and gold layers, then searches the visit summaries with **BM25 + embeddings** behind a **FastAPI** endpoint.
+- **Measured Results:** Hybrid search reached **0.761 recall@5** and **0.788 MRR@10** over 40 questions whose correct answers come from SQL. It has the best overall average, while embeddings alone score higher on paraphrased questions. **GitHub Actions** fails if average retrieval quality drops below a set threshold.
+- **Stack:** `Python` · `dbt Core` · `DuckDB` · `FastAPI` · `GitHub Actions`
+
 ### [Project Zero — Respiratory Sound Classifier for COPD (`proyecto-cero-epoc`)](https://github.com/GabrielSMurillo/proyecto-cero-epoc)
 - **What it does:** End-to-end audio classification system and containerized **FastAPI** microservice detecting respiratory pathologies (including COPD biomarkers) from Mel-spectrograms via a **2D-CNN (EfficientNet-B0)**.
 - **Verified Results:** **0.91 weighted F1-score** and **91% accuracy** (0.66 Healthy recall / 0.66 Pneumonia recall), outperforming Random Forest (`0.89` weighted F1) and 1D-CNN (`0.84` weighted F1) baselines.
