@@ -2,7 +2,7 @@
 
 **AI & Data Engineer** · Production Agentic Systems · Multi-Cloud (GCP, Azure, AWS) · HealthTech
 
-[Portfolio](https://portfolio-gabriel-murillo.vercel.app) · [Flagship Live Demo](https://clinical-trial-evidence-agent.vercel.app) · [LinkedIn](https://www.linkedin.com/in/gabriel-santiago-murillo01/) · [Email](mailto:santiagomurillob@gmail.com)
+[Portfolio](https://gabrielmurillo.dev) · [Flagship Live Demo](https://clinical-trial-evidence-agent.vercel.app) · [LinkedIn](https://www.linkedin.com/in/gabriel-santiago-murillo01/) · [Email](mailto:santiagomurillob@gmail.com)
 
 > Bogotá, Colombia (`UTC-5` · Direct US Time Zone Overlap) · English C1 · Open to US Remote Roles (`AI Engineer` · `Forward Deployed Engineer` · `Senior Data Engineer`) and **Agent Production Readiness** sprints.
 
@@ -71,5 +71,5 @@ My day-to-day engineering work lives in private repositories under a separate wo
 - **Stack:** `Python` · `NumPy` · `SciPy (odeint)` · `Matplotlib`
 
 ### [Developer Portfolio (`portfolio-gabriel-murillo`)](https://github.com/GabrielSMurillo/portfolio-gabriel-murillo)
-- **What it does:** Personal engineering portfolio and interactive project showcase deployed at [portfolio-gabriel-murillo.vercel.app](https://portfolio-gabriel-murillo.vercel.app).
+- **What it does:** Personal engineering portfolio and interactive project showcase deployed at [gabrielmurillo.dev](https://gabrielmurillo.dev).
 - **Stack:** `Next.js 15` · `React 19` · `TypeScript` · `Tailwind CSS` · `Zod` · `Jest`
