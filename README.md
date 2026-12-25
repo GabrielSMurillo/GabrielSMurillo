@@ -44,6 +44,12 @@ My day-to-day engineering work lives in private repositories under a separate wo
 
 ---
 
+### [Client File Onboarding (`client-file-onboarding`)](https://github.com/GabrielSMurillo/client-file-onboarding)
+- **Live Demo:** [Open the guided tour](https://client-file-onboarding-73e3x5mexq-uc.a.run.app) (**GCP Cloud Run**, synthetic data only)
+- **What it does:** Maps client files with different headers, languages, and date formats to one member schema. It asks a person only about unclear columns, remembers their decisions, and loads each file once or not at all.
+- **Reliability & Results:** Idempotent loads, retries, a dead-letter step with replay, and quarantine for bad rows. In CI evals over 10 synthetic layouts (86 columns), it accepted **60 columns without review, none of them wrong**, and sent 26 to a person.
+- **Stack:** `Python` · `FastAPI` · `PostgreSQL` · `Docker` · `Cloud Run` · `GitHub Actions`
+
 ### [Clinical FHIR Lakehouse & Hybrid Search (`clinical-fhir-lakehouse`)](https://github.com/GabrielSMurillo/clinical-fhir-lakehouse)
 - **What it does:** Models synthetic **FHIR R4** records (Synthea) with **dbt Core + DuckDB** through tested bronze, silver, and gold layers, then searches the visit summaries with **BM25 + embeddings** behind a **FastAPI** endpoint.
 - **Measured Results:** Hybrid search reached **0.761 recall@5** and **0.788 MRR@10** over 40 questions whose correct answers come from SQL. It has the best overall average, while embeddings alone score higher on paraphrased questions. **GitHub Actions** fails if average retrieval quality drops below a set threshold.
